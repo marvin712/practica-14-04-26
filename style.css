@@ -1,10 +1,59 @@
 *{
     margin: 0;
     padding: 0;
+}
+
+
+html{
+    font-size: 62.5%;
     box-sizing: border-box;
 }
 
-body{
-    font-size: 62.5%;
-    background-color: blueviolet;
+.container{
+    width: 90%;
+    max-width: 130rem;
+    margin: auto;
+}
+
+header{
+    background-color: #000;
+    color: #fff;
+    padding: 2.8rem 0;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+nav > a > img{
+    width: 16rem;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 5rem;
+    align-items: center;
+}
+
+ul > li > a {
+    text-decoration: none;
+    font-size: 2rem;
+    color: #fff;
+    position: relative;
+}
+
+ul > li > a::before{
+    content: "";
+    width: 0;
+    height: .1rem;
+    position:absolute;
+    background-color: red;
+    top: 100%;
+    transition: all .3s ease-in;
+}
+
+ul > li > a:hover::before{
+    width: 105%;
 }
